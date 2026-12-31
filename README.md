@@ -47,12 +47,14 @@ class AnuragSingh:
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0B0F19?style=for-the-badge&amp;logo=python&amp;logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/R-0B0F19?style=for-the-badge&amp;logo=r&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/NumPy-0B0F19?style=for-the-badge&amp;logo=numpy&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/Pandas-0B0F19?style=for-the-badge&amp;logo=pandas&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/scikit--learn-0B0F19?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/TensorFlow-0B0F19?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/Jupyter-0B0F19?style=for-the-badge&amp;logo=jupyter&amp;logoColor=00E5FF" />
   <br/>
+  <img src="https://img.shields.io/badge/Java-0B0F19?style=for-the-badge&amp;logo=openjdk&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/C++-0B0F19?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/C-0B0F19?style=for-the-badge&amp;logo=c&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/MySQL-0B0F19?style=for-the-badge&amp;logo=mysql&amp;logoColor=00E5FF" />
@@ -60,7 +62,6 @@ class AnuragSingh:
   <img src="https://img.shields.io/badge/Linux-0B0F19?style=for-the-badge&amp;logo=linux&amp;logoColor=00E5FF" />
   <img src="https://img.shields.io/badge/HTML5%20%2B%20CSS-0B0F19?style=for-the-badge&amp;logo=html5&amp;logoColor=00E5FF" />
 </p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0F19,50:00E5FF,100:0B0F19&amp;height=2" width="100%"/>
 
 <p align="center">
@@ -83,8 +84,8 @@ class AnuragSingh:
 
 | Project | Stack | What it does |
 |---|---|---|
-| 📚 **Library Management System** | `Python` `MySQL` | Stores, retrieves and manages library data with a database backend |
-| 🧩 **DSA Practice** | `Java` | Structured collection of data structure and algorithm solutions |
+| 📚 **[Library Management System](https://github.com/anuragsingh846/Library-Management-System-Python-MySQL)** | `Python` `MySQL` | Stores, retrieves and manages library data with a database backend |
+| 🧩 **[DSA Practice](https://github.com/anuragsingh846/Java-DSA)** | `Java` | Structured collection of data structure and algorithm solutions in Java |
 | 🔬 **ML Project Lab** | `Python` `Scikit-learn` `TensorFlow` | Real-world datasets, full pipeline from cleaning to evaluation, *coming soon* |
 
 > Every ML project ships with: data cleaning · EDA · model comparison · evaluation metrics · a short write-up.
@@ -99,7 +100,7 @@ class AnuragSingh:
 |---|---|
 | 🤖 **ML and Deep Learning** | Scikit-learn, TensorFlow, and the intuition behind the models |
 | 📊 **Data** | Pandas, NumPy and MySQL on messy, real-world datasets |
-| ⚡ **Problem Solving** | Efficient, optimized solutions in Python |
+| ⚡ **Problem Solving** | DSA and optimized solutions in Java and Python |
 | ⚙️ **Backend and APIs** | Serving models and building the systems around them |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0F19,50:00E5FF,100:0B0F19&amp;height=2" width="100%"/>
@@ -131,7 +132,7 @@ class AnuragSingh:
   <a href="https://www.linkedin.com/in/anurag-singh-53440a377/"><img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=for-the-badge&amp;logo=linkedin&amp;logoColor=00E5FF" /></a>
   <a href="mailto:sagar4uallthetime@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&amp;logo=gmail&amp;logoColor=00E5FF" /></a>
   <a href="https://x.com/__dot_dot_"><img src="https://img.shields.io/badge/X-0B0F19?style=for-the-badge&amp;logo=x&amp;logoColor=00E5FF" /></a>
-  <a href="https://www.instagram.com/__dot_dot_/"><img src="https://img.shields.io/badge/Instagram-0B0F19?style=for-the-badge&amp;logo=instagram&amp;logoColor=00E5FF" /></a>
+  <a href="https://www.instagram.com/ordinary.ocean/"><img src="https://img.shields.io/badge/Instagram-0B0F19?style=for-the-badge&amp;logo=instagram&amp;logoColor=00E5FF" /></a>
 </p>
 
 <p align="center">
