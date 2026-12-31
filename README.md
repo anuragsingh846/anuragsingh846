@@ -28,7 +28,7 @@ class AnuragSingh:
     education  = "B.Tech CSE (AI/ML)"
     languages  = ["Python", "C++", "Java", "R", "SQL", "C", "HTML", "CSS"]
     ml_stack   = ["NumPy", "Pandas", "Scikit-learn"]
-    foundation = ["DSA in C++", "Probability", "Statistics", "Linear Algebra"]
+    foundation = ["DSA in Java", "Probability", "Statistics", "Linear Algebra"]
     tools      = ["Git", "Linux", "MySQL", "Jupyter"]
     interests  = ["APIs", "Backend systems", "Real-world AI applications"]
 
@@ -84,7 +84,7 @@ class AnuragSingh:
 | Project | Stack | What it does |
 |---|---|---|
 | 📚 **Library Management System** | `Python` `MySQL` | Stores, retrieves and manages library data with a database backend |
-| 🧩 **DSA Practice** | `C++` | Structured collection of data structure and algorithm solutions |
+| 🧩 **DSA Practice** | `Java` | Structured collection of data structure and algorithm solutions |
 | 🔬 **ML Project Lab** | `Python` `Scikit-learn` `TensorFlow` | Real-world datasets, full pipeline from cleaning to evaluation, *coming soon* |
 
 > Every ML project ships with: data cleaning · EDA · model comparison · evaluation metrics · a short write-up.
